@@ -1,0 +1,2191 @@
+Auto-Transcript Start Time:  18:24:05, 30 May 2026 Bangladesh Standard Time 
+Current Directory: "D:\ddse\pod_vortex_street"
+Information: The server has started and is running.
+
+              Welcome to ANSYS Fluent 2025 R2
+
+              Copyright 1987-2025 ANSYS, Inc. All Rights Reserved.
+              Unauthorized use, distribution or duplication is prohibited.
+              This product is subject to U.S. laws governing export and re-export.
+              For full Legal Notice, see documentation.
+
+Build Time: Jun 16 2025 10:46:43 EDT  Build Id: 10204  
+ 
+Connected License Server List:	<Shared_Web_License_Server>
+
+     --------------------------------------------------------------
+     This is a student version of ANSYS FLUENT. Usage of this product
+     license is limited to the terms and conditions specified in your ANSYS
+     license form, additional terms section.
+     --------------------------------------------------------------
+Host spawning Node 0 on machine "DESKTOP-35JF8CR" (win64).
+
+-----------------------------------------------------------------------------------------
+ID    Hostname         Core  O.S.         PID    Vendor                                 
+-----------------------------------------------------------------------------------------
+n3    DESKTOP-35JF8CR  4/12  Windows-x64  14776  12th Gen Intel(R) Core(TM) i5-12400    
+n2    DESKTOP-35JF8CR  3/12  Windows-x64  11872  12th Gen Intel(R) Core(TM) i5-12400    
+n1    DESKTOP-35JF8CR  2/12  Windows-x64  13708  12th Gen Intel(R) Core(TM) i5-12400    
+n0*   DESKTOP-35JF8CR  1/12  Windows-x64  16172  12th Gen Intel(R) Core(TM) i5-12400    
+host  DESKTOP-35JF8CR        Windows-x64  16108  12th Gen Intel(R) Core(TM) i5-12400    
+
+MPI Option Selected: intel
+Selected system interconnect: default
+-----------------------------------------------------------------------------------------
+
+Cleanup script file is D:\\ddse\\pod_vortex_street\\cleanup-fluent-DESKTOP-35JF8CR-16108.bat
+
+Graphics driver currently in use: dx11
+
+
+Posting ANSYS Product Improvement Program startup data
+Done.
+>>> Fast-loading "D:\ANSYS_2025R2\ANSYS Inc\ANSYS Student\v252\fluent\fluent25.2.0\\addons\afd\lib\hdfio.bin"
+Done.
+Multicore SMT processors detected. Processor affinity set!
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1.cas.h5" in NODE0 mode ...
+  Reading mesh ...
+       12615 cells,     1 cell zone  ...
+          12615 mixed cells,  zone id: 2
+       25483 faces,     5 face zones ...
+          24972 2D interior faces,  zone id: 1
+            360 2D wall faces,  zone id: 5
+             60 2D velocity-inlet faces,  zone id: 6
+             60 2D pressure-outlet faces,  zone id: 7
+             31 2D wall faces,  zone id: 8
+       12868 nodes,     1 node zone  ...
+  Done.
+
+
+Building...
+     mesh
+	distributing mesh
+		parts....,
+		faces....,
+		nodes....,
+		cells....,
+        bandwidth reduction using Reverse Cuthill-McKee: 3145/63 = 49.9206
+     materials,
+     interface,
+     domains,
+	mixture
+     zones,
+	cylinder_wall
+	outlet
+	inlet
+	wall
+	interior-surface_body
+	surface_body
+     parallel,
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00000.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00001.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00002.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00003.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00004.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00005.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00006.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00007.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00008.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00009.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00010.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00011.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00012.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00013.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00014.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00015.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00016.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00017.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00018.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00019.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00020.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00021.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00022.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00023.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00024.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00025.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00026.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00027.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00028.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00029.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00030.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00031.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00032.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00033.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00034.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00035.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00036.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00037.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00038.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00039.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00040.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00041.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00042.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00043.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00044.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00045.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00046.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00047.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00048.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00049.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00050.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00051.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00052.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00053.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00054.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00055.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00056.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00057.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00058.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00059.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00060.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00061.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00062.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00063.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00064.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00065.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00066.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00067.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00068.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00069.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00070.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00071.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00072.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00073.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00074.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00075.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00076.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00077.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00078.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00079.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00080.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00081.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00082.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00083.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00084.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00085.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00086.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00087.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00088.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00089.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00090.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00091.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00092.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00093.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00094.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00095.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00096.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00097.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00098.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00099.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00100.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00101.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00102.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00103.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00104.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00105.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00106.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00107.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00108.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00109.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00110.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00111.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00112.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00113.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00114.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00115.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00116.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00117.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00118.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00119.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00120.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00121.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00122.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00123.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00124.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00125.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00126.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00127.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00128.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00129.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00130.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00131.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00132.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00133.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00134.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00135.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00136.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00137.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00138.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00139.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00140.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00141.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00142.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00143.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00144.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00145.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00146.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00147.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00148.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00149.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00150.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00151.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00152.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00153.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00154.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00155.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00156.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00157.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00158.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00159.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00160.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00161.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00162.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00163.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00164.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00165.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00166.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00167.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00168.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00169.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00170.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00171.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00172.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00173.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00174.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00175.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00176.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00177.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00178.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00179.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00180.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00181.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00182.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00183.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00184.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00185.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00186.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00187.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00188.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00189.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00190.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00191.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00192.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00193.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00194.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00195.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00196.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00197.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00198.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00199.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00200.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00201.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00202.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00203.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00204.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00205.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00206.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00207.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00208.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00209.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00210.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00211.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00212.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00213.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00214.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00215.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00216.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00217.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00218.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00219.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00220.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00221.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00222.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00223.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00224.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00225.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00226.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00227.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00228.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00229.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00230.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00231.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00232.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00233.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00234.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00235.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00236.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00237.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00238.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00239.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00240.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00241.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00242.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00243.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00244.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00245.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00246.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00247.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00248.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00249.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00250.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00251.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00252.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00253.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00254.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00255.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00256.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00257.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00258.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00259.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00260.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00261.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00262.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00263.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00264.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00265.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00266.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00267.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00268.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00269.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00270.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00271.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00272.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00273.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00274.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00275.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00276.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00277.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00278.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00279.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00280.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00281.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00282.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00283.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00284.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00285.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00286.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00287.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00288.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00289.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00290.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00291.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00292.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00293.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00294.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00295.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00296.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00297.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00298.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Reading from DESKTOP-35JF8CR:"D:\ddse\pod_vortex_street\data\FFF-1-00299.dat.h5" in NODE0 mode ...
+
+
+  Reading results.
+Parallel variables...
+Done.
+
+Posting ANSYS Product Improvement Program performance data 
+Done.
+Shutting down Server...
+Services Shutdown...Done.
+Server Shutdown...Done.
+Queue Cleared...Done.
+Shutdown Complete.
+Auto-Transcript Stop Time:  18:36:46, 30 May 2026 Bangladesh Standard Time 
+Total Transcript Time: 12 Minute 41 Second.
